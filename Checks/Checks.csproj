@@ -1,0 +1,10 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net10.0</TargetFramework>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="../Combat/MonsterFormationAssignment.cs" />
+    <Compile Include="../Combat/AttackOrder.cs" />
+  </ItemGroup>
+</Project>
